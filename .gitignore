@@ -1,0 +1,16 @@
+# Jupyter'in otomatik yedekleri
+.ipynb_checkpoints/
+
+# Python önbelleği ve sanal ortam
+__pycache__/
+.venv/
+venv/
+
+# Defterlerin yeniden ürettiği ara dosyalar
+test_fotograflari/
+sonuclar/hizalanmis/
+
+# Kendi çektiğiniz ham fotoğraflar ve videolar (büyük olabilir)
+fotograflar/
+*.mp4
+*.avi
