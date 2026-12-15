@@ -1,0 +1,40 @@
+﻿senaryo;tohum;beklenen;bariyer;durum;mesaj;okunan_kelime;kabarik_oran
+gercek;11;AÇ;AÇIK;KOŞULLAR SAĞLANDI;Kelime 'engelli' okundu ve noktaların %100'i kabarık davranıyor.;engelli;1.0
+gercek_egik;11;AÇ;AÇIK;KOŞULLAR SAĞLANDI;Kelime 'engelli' okundu ve noktaların %100'i kabarık davranıyor.;engelli;1.0
+gercek_karanlik;11;AÇ;AÇIK;KOŞULLAR SAĞLANDI;Kelime 'engelli' okundu ve noktaların %100'i kabarık davranıyor.;engelli;1.0
+gercek_kirli;11;AÇ;AÇIK;KOŞULLAR SAĞLANDI;Kelime 'engelli' okundu ve noktaların %100'i kabarık davranıyor.;engelli;1.0
+gercek_hareketli;11;AÇ;AÇIK;KOŞULLAR SAĞLANDI;Kelime 'engelli' okundu ve noktaların %100'i kabarık davranıyor.;engelli;1.0
+gercek_parlak_yuzey;11;AÇ;AÇIK;KOŞULLAR SAĞLANDI;Kelime 'engelli' okundu ve noktaların %100'i kabarık davranıyor.;engelli;1.0
+ezik_noktalar;11;KAPALI;KAPALI;KABARTMA DOĞRULANAMADI;Noktaların sadece %60'i kabarık davranıyor (en az %80 gerekli).;engelli;0.6
+eksik_nokta;11;KAPALI;KAPALI;BRAILLE OKUNAMADI;2. hücrede tanınmayan nokta düzeni: [1, 4, 5].;e??elli;0.9
+braillesiz;11;KAPALI;KAPALI;BRAILLE OKUNAMADI;Braille bölgesinde hiç nokta bulunamadı.;       ;0.0
+yanlis_kelime;11;KAPALI;KAPALI;KELİME EŞLEŞMEDİ;Okunan kelime 'gelin', beklenen 'engelli'.;gelin  ;0.4
+duz_baski;11;KAPALI;KAPALI;KABARTMA DOĞRULANAMADI;Noktaların sadece %0'i kabarık davranıyor (en az %80 gerekli).;engelli;0.0
+fotokopi;11;KAPALI;KAPALI;AMBLEM BULUNAMADI;(sol ışık) Yeterince büyük mavi bölge yok (alan oranı 0.0000).;;
+ekran;11;KAPALI;KAPALI;KABARTMA DOĞRULANAMADI;Noktaların sadece %0'i kabarık davranıyor (en az %80 gerekli).;engelli;0.0
+gercek;12;AÇ;AÇIK;KOŞULLAR SAĞLANDI;Kelime 'engelli' okundu ve noktaların %100'i kabarık davranıyor.;engelli;1.0
+gercek_egik;12;AÇ;AÇIK;KOŞULLAR SAĞLANDI;Kelime 'engelli' okundu ve noktaların %100'i kabarık davranıyor.;engelli;1.0
+gercek_karanlik;12;AÇ;AÇIK;KOŞULLAR SAĞLANDI;Kelime 'engelli' okundu ve noktaların %100'i kabarık davranıyor.;engelli;1.0
+gercek_kirli;12;AÇ;AÇIK;KOŞULLAR SAĞLANDI;Kelime 'engelli' okundu ve noktaların %100'i kabarık davranıyor.;engelli;1.0
+gercek_hareketli;12;AÇ;AÇIK;KOŞULLAR SAĞLANDI;Kelime 'engelli' okundu ve noktaların %100'i kabarık davranıyor.;engelli;1.0
+gercek_parlak_yuzey;12;AÇ;AÇIK;KOŞULLAR SAĞLANDI;Kelime 'engelli' okundu ve noktaların %100'i kabarık davranıyor.;engelli;1.0
+ezik_noktalar;12;KAPALI;KAPALI;KABARTMA DOĞRULANAMADI;Noktaların sadece %60'i kabarık davranıyor (en az %80 gerekli).;engelli;0.6
+eksik_nokta;12;KAPALI;KAPALI;BRAILLE OKUNAMADI;2. hücrede tanınmayan nokta düzeni: [1, 4, 5].;e??elli;0.9
+braillesiz;12;KAPALI;KAPALI;BRAILLE OKUNAMADI;Braille bölgesinde hiç nokta bulunamadı.;       ;0.0
+yanlis_kelime;12;KAPALI;KAPALI;KELİME EŞLEŞMEDİ;Okunan kelime 'gelin', beklenen 'engelli'.;gelin  ;0.4
+duz_baski;12;KAPALI;KAPALI;KABARTMA DOĞRULANAMADI;Noktaların sadece %0'i kabarık davranıyor (en az %80 gerekli).;engelli;0.0
+fotokopi;12;KAPALI;KAPALI;AMBLEM BULUNAMADI;(sol ışık) Yeterince büyük mavi bölge yok (alan oranı 0.0000).;;
+ekran;12;KAPALI;KAPALI;KABARTMA DOĞRULANAMADI;Noktaların sadece %0'i kabarık davranıyor (en az %80 gerekli).;engelli;0.0
+gercek;13;AÇ;AÇIK;KOŞULLAR SAĞLANDI;Kelime 'engelli' okundu ve noktaların %100'i kabarık davranıyor.;engelli;1.0
+gercek_egik;13;AÇ;AÇIK;KOŞULLAR SAĞLANDI;Kelime 'engelli' okundu ve noktaların %100'i kabarık davranıyor.;engelli;1.0
+gercek_karanlik;13;AÇ;AÇIK;KOŞULLAR SAĞLANDI;Kelime 'engelli' okundu ve noktaların %100'i kabarık davranıyor.;engelli;1.0
+gercek_kirli;13;AÇ;AÇIK;KOŞULLAR SAĞLANDI;Kelime 'engelli' okundu ve noktaların %100'i kabarık davranıyor.;engelli;1.0
+gercek_hareketli;13;AÇ;AÇIK;KOŞULLAR SAĞLANDI;Kelime 'engelli' okundu ve noktaların %100'i kabarık davranıyor.;engelli;1.0
+gercek_parlak_yuzey;13;AÇ;AÇIK;KOŞULLAR SAĞLANDI;Kelime 'engelli' okundu ve noktaların %100'i kabarık davranıyor.;engelli;1.0
+ezik_noktalar;13;KAPALI;KAPALI;KABARTMA DOĞRULANAMADI;Noktaların sadece %60'i kabarık davranıyor (en az %80 gerekli).;engelli;0.6
+eksik_nokta;13;KAPALI;KAPALI;BRAILLE OKUNAMADI;2. hücrede tanınmayan nokta düzeni: [1, 4, 5].;e??elli;0.9
+braillesiz;13;KAPALI;KAPALI;BRAILLE OKUNAMADI;Braille bölgesinde hiç nokta bulunamadı.;       ;0.0
+yanlis_kelime;13;KAPALI;KAPALI;KELİME EŞLEŞMEDİ;Okunan kelime 'gelin', beklenen 'engelli'.;gelin  ;0.4
+duz_baski;13;KAPALI;KAPALI;KABARTMA DOĞRULANAMADI;Noktaların sadece %0'i kabarık davranıyor (en az %80 gerekli).;engelli;0.0
+fotokopi;13;KAPALI;KAPALI;AMBLEM BULUNAMADI;(sol ışık) Yeterince büyük mavi bölge yok (alan oranı 0.0000).;;
+ekran;13;KAPALI;KAPALI;KABARTMA DOĞRULANAMADI;Noktaların sadece %0'i kabarık davranıyor (en az %80 gerekli).;engelli;0.0

@@ -35,21 +35,65 @@ kısaltmalı yazım kuralı doğrulanmamıştır.
 | Aşama | Defter | Durum |
 |---|---|---|
 | 0 – Amblem tasarımı | `00_amblem_tasarimi.ipynb` | ✅ |
-| A – Amblemi bulma ve hizalama | `01_amblem_bulma.ipynb` | ✅ (yapay fotoğraflarla test edildi) |
-| B – Sağ üst Braille bölgesini çıkarma | `02_braille_bolgesi.ipynb` | ⏳ |
-| C – Noktaları ve kelimeyi okuma | `03_braille_okuma.ipynb` | ⏳ |
-| D – İki aydınlatmayla kabartma kontrolü | `04_kabartma_kontrolu.ipynb` | ⏳ (fiziksel örnek gerekli) |
-| E – Uçtan uca karar | `05_karar.ipynb` | ⏳ |
-| F – Canlı kamera | `06_canli.ipynb` | ⏳ |
-| G – Arduino + servo bariyer (isteğe bağlı) | – | ⏳ |
+| A – Amblemi bulma ve hizalama | `01_amblem_bulma.ipynb` | ✅ yapay fotoğraflarla test edildi |
+| B – Sağ üst Braille bölgesini çıkarma | `02_braille_bolgesi.ipynb` | ✅ yapay fotoğraflarla test edildi |
+| C – Noktaları ve kelimeyi okuma | `03_braille_okuma.ipynb` | ✅ yapay fotoğraflarla test edildi |
+| D – İki aydınlatmayla kabartma kontrolü | `04_kabartma_kontrolu.ipynb` | ⚠️ yapay görüntülerle çalışıyor, gerçek LED fotoğraflarıyla denenmeli |
+| E – Uçtan uca karar ve test | `05_karar_ve_test.ipynb` | ✅ yapay test seti |
+| F – Canlı kamera | `06_canli_kamera.ipynb` | ⚠️ yazıldı, kamerayla denenmedi |
+| G – Arduino + servo bariyer (isteğe bağlı) | `06_canli_kamera.ipynb` sonundaki örnek | ⏳ denenmedi |
+
+Ortak fonksiyonlar `braille_araclari.py` (A, B, C) ve `kabartma_karar.py` (D, E) dosyalarında.
+Bütün eşikler bu dosyaların başındaki `AYAR` sözlüklerinde. `yapay_sahne.py` sadece test için yapay görüntü üretir.
+
+### Karar zinciri
+
+Kontroller sırayla yapılır. Biri geçmezse bariyer **KAPALI** kalır.
+
+1. Amblem bulunamadı → **AMBLEM BULUNAMADI**
+2. Bulanık veya noktalar çok küçük → **GÖRÜNTÜ YETERSİZ**
+3. Nokta yok, ızgaraya oturmayan nokta var veya tanınmayan düzen → **BRAILLE OKUNAMADI**
+4. Kelime "engelli" değil → **KELİME EŞLEŞMEDİ**
+5. Noktalar kabarık davranmıyor → **KABARTMA DOĞRULANAMADI**
+6. Hepsi geçti → **KOŞULLAR SAĞLANDI: maket bariyeri aç**
 
 ![A aşaması sonuçları](sonuclar/A_asamasi_sonuclar.png)
+
+![C aşaması: Braille okuma](sonuclar/C_okuma_sonuclari.png)
+
+![D aşaması: kabartma kontrolü](sonuclar/D_kabartma.png)
+
+## Test sonuçları (yapay görüntüler)
+
+Eşikler ayarlama setinde (tohum 1–3) kontrol edildi. Test seti (tohum 11–13, 13 senaryo × 3 = 39 deneme) ayrı tutuldu.
+Ayrıntılar: `sonuclar/test_sonuclari.csv`.
+
+| Ölçüm | Sonuç |
+|---|---|
+| Bariyer kararı doğruluğu | 39 / 39 |
+| Yanlış kabul (kopya veya hatalı amblemde açılma) | 0 |
+| Yanlış ret (gerçek amblemde açılmama) | 0 |
+| "engelli" kelimesini okuma | 27 / 27 |
+| Gerçek kabartma / düz kopya ayrımı | 24 / 24 |
+
+![E aşaması: test sonuçları](sonuclar/E_test_sonuclari.png)
+
+> **Bu sonuçlar yapay görüntülerden alındı.** Işık ve gürültü modeli basit olduğu için gerçek fotoğraflarda
+> başarı daha düşük olacaktır. Asıl değerlendirme fiziksel kabartmalı amblem, düz baskı, fotokopi ve ekran
+> fotoğraflarıyla yapılmalıdır (`05_karar_ve_test.ipynb` içinde önerilen test tablosu var).
+
+## Sınırlar
+
+- Braille yazısı gizli bir şifre değildir; "engelli" kelimesinin bulunması kişinin engelli olduğunu kanıtlamaz.
+- Fiziksel kabartmalı amblemin kopyası üretilebilir; yapışkanlı olması tek başına güvenlik sağlamaz.
+- Kabartma kontrolü yükseklik ölçmez, sadece noktaların iki yönden ışıkta kabarık gibi davranıp davranmadığına bakar.
+- Eşikler evrensel değildir; kendi kameranız, ışığınız ve amblem malzemenizle yeniden ayarlanmalıdır.
 
 ## Kurulum
 
 ```bash
-pip install opencv-python numpy matplotlib pillow notebook
+pip install -r requirements.txt
 jupyter notebook
 ```
 
-Defterleri sırayla çalıştırın (önce `00`, sonra `01`).
+Defterleri sırayla çalıştırın: `00` → `01` → `02` → `03` → `04` → `05`. `06` için kamera gerekir.
